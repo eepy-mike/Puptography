@@ -1,0 +1,555 @@
+/*
+  Fonts
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+body {
+  font-family: 'Montserrat', Arial, Tahoma, serif;
+}
+
+/*
+  Navigation Bar Styling
+*/
+
+* {
+  padding: 0;
+  margin: ;
+}
+
+body {
+  color: #000000;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #355e3b;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+}
+
+
+/* Logo on the left */
+.logo-header {
+  width: 10%;
+}
+
+/* Navigation links justifed right */
+.nav-links {
+  display: flex;
+  list-style: none;
+  justify-content: right;
+  flex: 1 1 auto; /* takes all available space */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #FFF;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #b5651d; /* color on hover */
+}
+
+
+.nav-links li {
+  padding: 0 1rem;
+}
+
+.spacer {
+  flex: 0 0 auto; /* fixed size, no grow */
+  width: 100px; /* same width as logo or adjust as needed */
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFFF
+}
+
+ /*
+  Extra small devices (phones, 600px and down)
+*/
+@media only screen and (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-direction: column;
+    padding-top: 0.5rem;
+  }
+  nav li {
+    padding: 0.5rem 0;
+  }
+
+  position: sticky;
+}
+
+/*
+  Hero Image + Text
+*/
+
+img.hero_logo
+{
+  padding-top: 4rem;
+  display: block;
+  margin: 0 auto; /* centers it horizontally */
+  width: 95%;
+  width: 65%;
+}
+
+.hero{
+display:block;
+width:100%;
+height:70vh;
+background-image: url(img/hero.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+-webkit-background-size: cover;
+-moz-background-size: cover;
+-o-background-size: cover;
+background-size:cover;
+}
+
+.hero h1{
+ font-family: Pacifico, Tahoma, Serif;
+ color:#FFF;
+ text-align: center;
+ padding: 3rem;
+}
+
+.hero p{
+ font-family: Montserrat, Arial, Tahoma, Serif;
+ color: #fff;
+ text-align: center;
+ padding: 2rem;
+ font-size: 28px;
+ text-shadow:
+  -1px -1px 0 #000,
+   1px -1px 0 #000,
+  -1px 1px 0 #000,
+   1px 1px 0 #000;
+
+}
+
+/*
+  Main Text Styling
+*/
+
+h1.center
+{
+  padding: 4rem;
+  text-align: center;
+  /*font-family: Arial, Tahoma, Serif;*/
+  font-size: 265%;
+}
+
+h1.center_bottom_padding
+{
+  text-align: center;
+  /*font-family: Arial, Tahoma, Serif;*/
+  font-size: 265%;
+  padding: 0 0rem 4rem 0rem
+}
+
+p.main
+{
+  font-size: 130%;
+  padding: 0 5rem 1rem 5rem; /* top right bottom left */
+  text-align: center;
+}
+
+p.centered
+{
+  font-size: 130%;
+  padding: 0 5rem 5rem 5rem; /* top right bottom left */
+  text-align: center;
+}
+
+p {
+  font-size: 120%;
+  padding: 0 5rem 5rem 5rem; /* top right bottom left */
+}
+
+h2
+{
+  text-align: center;
+  font-size:230%;
+  padding: 0 0rem 2rem 0rem; /* top right bottom left */
+}
+/*
+  Service Gallery
+*/
+
+.service-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* space between images */
+  justify-content: center; /* center the gallery */
+  padding: 0 0rem 3rem 0rem
+}
+
+.service-gallery-item {
+  width: 200px; /* fixed or responsive width */
+  height: auto;
+  border-radius: 8px; /* optional rounded corners */
+}
+
+/*
+  Main Gallery
+*/
+
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* space between items */
+  justify-content: center; /* center items horizontally */
+  padding: 2rem; /* padding inside the gallery container */
+  margin: 0 auto; /* center the gallery block on the page */
+  box-sizing: border-box;
+}
+
+.gallery-landscape, .gallery-portrait {
+  overflow: hidden;
+  border-radius: 8px;
+  flex: 1 1 200px;
+  max-width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-landscape {
+  aspect-ratio: 20 / 9;
+}
+
+.gallery-portrait {
+  aspect-ratio: 9 / 20;
+}
+
+.gallery-landscape img, .gallery-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* or contain, depending on your preference */
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-landscape:hover, .gallery-portrait:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/*
+  Collapsing Menus
+*/
+
+details {
+  margin-bottom: 2rem; /* space between dropdowns */
+  cursor: pointer;
+  font-family: Montserrat, sans-serif;
+}
+
+.details.title {
+  width: 400px;
+  margin: 3rem auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  max-width: 800px;       /* optional max width to limit content width */
+  margin: 0 auto;         /* center horizontally */
+  box-sizing: border-box; /* include padding in width */
+}
+
+summary {
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.5rem;
+  background-color: #355e3b;
+  color: white;
+  border-radius: 5px;
+  user-select: none; /* prevent text selection on click */
+  display: inline-block;       /* Makes padding and size behave like a button */
+  padding: 10px 20px;          /* Vertical and horizontal padding */
+  color: white;                /* Text color */
+  border: none;                /* No default border */
+  border-radius: 5px;          /* Rounded corners */
+  cursor: pointer;             /* Pointer cursor on hover */
+  font-weight: bold;           /* Bold text */
+  user-select: none;           /* Prevent text selection on click */
+  transition: background-color 0.3s ease; /* Smooth hover transition */
+}
+
+.details.title {
+  width: 800px;
+  margin: 1rem auto; /* space between elements */
+  padding: 1rem; /* space inside the element */
+  box-sizing: border-box; /* ensures padding doesn't increase width */
+}
+
+.title > summary {
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  box-sizing: border-box; /* include padding in width */
+}
+
+summary::-webkit-details-marker {
+  display: none; /* hides default arrow in some browsers */
+}
+
+.title > summary {
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  box-sizing: border-box;
+  white-space: normal; /* allow wrapping */
+}
+
+p {
+  padding-left: 15px;
+  padding-right: 15px;
+  /* or shorthand: padding: 0 15px; */
+}
+
+/* Add a custom arrow */
+summary::before {
+  content: "▶"; /* right-pointing arrow */
+  display: inline-block;
+  margin-right: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when open */
+details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+summary::-webkit-details-marker {
+  display: none; /* hides the arrow in WebKit browsers (Chrome, Safari) */
+}
+
+summary::marker {
+  content: none; /* hides the arrow in Firefox and other browsers */
+}
+
+/* Style the nested paragraphs */
+details p {
+  margin-top: 0.5rem;
+  color: #000;
+  border-radius: 0 0 5px 5px;
+}
+
+.title > summary
+{
+  text-align: center;
+}
+
+
+/*
+  Buttons
+*/
+
+.button:hover {
+  background-color: #7b4f22;
+}
+
+.button:active {
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.4);
+}
+
+html, body {
+  height: 100%;           /* ensure full height */
+  margin: 0;
+}
+
+.center-button {
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center;     /* vertical centering */
+  height: 10vh;           /* full viewport height */
+  padding: 1rem 0;         /* padding top and bottom */
+  box-sizing: border-box;
+}
+
+.button {
+  background-color: #355e3b;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.button:hover {
+  background-color: #7b4f22;
+}
+
+/*
+  Date & Time
+*/
+
+input[type="date"],
+input[type="time"] {
+  background-color: #fff;
+  border: none;
+  color: black;
+  padding: 15px 32px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background-color 0.3s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+/* Hover effect */
+input[type="date"]:hover,
+input[type="time"]:hover {
+  background-color: #d3d3d3;
+}
+
+/* Focus and active states */
+input[type="date"]:focus,
+input[type="time"]:focus,
+input[type="date"]:active,
+input[type="time"]:active {
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.4);
+  outline: none;
+}
+
+/*
+  Dropdown Menu
+*/
+
+#pay {
+  position: relative;
+  background-color: #fff;
+  border: none;
+  color: black;
+  padding: 15px 32px 15px 15px; /* right padding for arrow */
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+#pay::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  transform: translateY(-50%) rotate(45deg);
+  border-right: 2px solid black;
+  border-bottom: 2px solid black;
+  transition: border-color 0.3s ease;
+}
+
+#pay:hover,
+#pay:focus,
+#pay:active {
+  background-color: #d3d3d3;
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.4);
+  outline: none;
+  color: black;
+}
+
+#pay:hover::after,
+#pay:focus::after,
+#pay:active::after {
+  border-color: #333;
+}
+
+
+.appointment-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: center;
+  font-family: Montserrat, Arial, sans-serif;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+}
+
+.appointment-row,
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.appointment-row label,
+.form-group label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+.appointment-row input,
+.form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+
+/*
+  Footer
+*/
+
+.footer {
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: #355e3b;
+   color: white;
+   text-align: center;
+}
+
+p.footer
+{
+  padding: 0;        /* remove padding on paragraph */
+  margin: 0;         /* remove margin on paragraph */
+  font-size: 115%;
+}
